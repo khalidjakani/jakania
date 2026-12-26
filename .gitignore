@@ -1,0 +1,10 @@
+node_modules/
+dist/
+tools/
+openhack-mobile/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.wrangler/
+.env
+.env.*
